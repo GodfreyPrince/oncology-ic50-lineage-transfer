@@ -8,6 +8,7 @@ authors:
     orcid: "https://orcid.org/0009-0000-0746-7947"
     affiliation: "Department of AI & Analytics, Apollo Hospitals, Chennai, India"
     email: "drgodfreyprince_a@apollohospitals.com"
+doi: "10.5281/zenodo.25875769"
 url: "https://github.com/GodfreyPrince/oncology-ic50-lineage-transfer"
 repository-code: "https://github.com/GodfreyPrince/oncology-ic50-lineage-transfer"
 license: MIT

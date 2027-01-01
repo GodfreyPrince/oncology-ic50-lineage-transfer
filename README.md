@@ -1,10 +1,12 @@
 # What Transfers Across Cancer Lineages? Predicting Drug Sensitivity from RNA and Mutation Profiles
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25875769.svg)](https://doi.org/10.5281/zenodo.25875769)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 **Author:** Dr. Godfrey Prince, MBBS, MBA  
 **Affiliation:** Department of AI & Analytics, Apollo Hospitals, Chennai, Tamil Nadu 600008, India  
 **ORCID:** [0009-0000-0746-7947](https://orcid.org/0009-0000-0746-7947)  
+**Preprint (Zenodo):** [10.5281/zenodo.25875769](https://doi.org/10.5281/zenodo.25875769)  
 **Contact:** drgodfreyprince_a@apollohospitals.com
 
 ## Abstract
@@ -53,7 +55,9 @@ We linked 12,637 GDSC2 release 8.5 log IC50 measurements for 20 drugs (13 target
 
 ## Citation
 
-See [`CITATION.cff`](CITATION.cff).
+See [`CITATION.cff`](CITATION.cff) or cite the Zenodo preprint:
+
+> Prince, G. (2027). *What Transfers Across Cancer Lineages? Predicting Drug Sensitivity from RNA and Mutation Profiles*. Zenodo. https://doi.org/10.5281/zenodo.25875769
 
 ## License
 
