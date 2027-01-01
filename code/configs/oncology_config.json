@@ -1,0 +1,269 @@
+{
+  "study": "Project 08 - Pan-Cancer Drug Sensitivity (IC50) Under Unseen Cancer-Type Shift",
+  "author": "Godfrey Prince",
+  "seed": 2026,
+  "n_bootstrap": 2000,
+  "min_lineage_n": 15,
+  "min_drug_lines": 400,
+  "min_drug_lineages": 10,
+  "top_variable_genes": 2000,
+  "random_cv_folds": 5,
+  "data_sources": {
+    "gdsc_release": "8.5",
+    "gdsc_base_url": "https://cog.sanger.ac.uk/cancerrxgene/GDSC_release8.5/",
+    "depmap_release": "24Q4 Public",
+    "depmap_figshare_article": 27993248,
+    "depmap_files": {
+      "Model.csv": {
+        "figshare_file_id": 51065297,
+        "bytes": 645696,
+        "sha256": "b7a0c1385e6cef30132b56aff61f1261d11e3f490490b355c430d32ee0dbdcfa"
+      },
+      "OmicsExpressionProteinCodingGenesTPMLogp1.csv": {
+        "figshare_file_id": 51065489,
+        "bytes": 506628654,
+        "sha256": "2a71dc94110efcc0221eae821bb93a9f03b54bea16f005818911a09d33383d56"
+      },
+      "OmicsSomaticMutations.csv": {
+        "figshare_file_id": 51065732,
+        "bytes": 338945382,
+        "sha256": "92e86ab6a8457ef99908daf2a2c82d9529320e23cd6c6b7adc128adc1e0f41c8"
+      },
+      "README.txt": {
+        "figshare_file_id": 51065795,
+        "bytes": 43103,
+        "sha256": "f744a5cf5c112e01276e772679157aac8e85cdc4a8f6d3b86d808e3bfd332891"
+      }
+    },
+    "gdsc_files": {
+      "GDSC1_fitted_dose_response_27Oct23.xlsx": {
+        "bytes": 29353210,
+        "sha256": "837b0686500fde75179e490de08f034abd9f882d8b0253d637bafe83e156dafd"
+      },
+      "GDSC2_fitted_dose_response_27Oct23.xlsx": {
+        "bytes": 21330376,
+        "sha256": "f950a7027be265f8a7a74220a27fd18cbd368485349bd8c2048e88bb1cd07560"
+      },
+      "Cell_Lines_Details.xlsx": {
+        "bytes": 117316,
+        "sha256": "5520e779d25469f864de9cc5d42b99bf9632bd346607c0ee6a9ebad7ece17ac3"
+      },
+      "screened_compounds_rel_8.5.csv": {
+        "bytes": 46414,
+        "sha256": "d3cbb8b595980b36bf92d54af1da1dd995d2e2ce624c7cc70aacf2a754dce782"
+      }
+    }
+  },
+  "drugs": [
+    {
+      "drug": "Dabrafenib",
+      "gdsc2_drug_id": 1373,
+      "class": "Targeted",
+      "biomarker": "BRAF",
+      "biomarker_label": "BRAF driver mutation",
+      "biomarker_rationale": "BRAF V600E/V600K is the guideline biomarker for dabrafenib in melanoma, NSCLC, thyroid and colorectal cancer (CRC requires combination).",
+      "target": "BRAF"
+    },
+    {
+      "drug": "Trametinib",
+      "gdsc2_drug_id": 1372,
+      "class": "Targeted",
+      "biomarker": "BRAF",
+      "biomarker_label": "BRAF driver mutation",
+      "biomarker_rationale": "MEK inhibition is the guideline partner of BRAF inhibition; BRAF-mutant tumors are the canonical MEK-dependent subset.",
+      "target": "MEK1/2"
+    },
+    {
+      "drug": "Selumetinib",
+      "gdsc2_drug_id": 1062,
+      "class": "Targeted",
+      "biomarker": "BRAF",
+      "biomarker_label": "BRAF driver mutation",
+      "biomarker_rationale": "MAPK-pathway activation by BRAF mutation is the paradigmatic predictive lesion for MEK inhibitors (selumetinib is approved for NF1-related plexiform neurofibroma).",
+      "target": "MEK1/2"
+    },
+    {
+      "drug": "Afatinib",
+      "gdsc2_drug_id": 1032,
+      "class": "Targeted",
+      "biomarker": "EGFR",
+      "biomarker_label": "EGFR driver mutation",
+      "biomarker_rationale": "EGFR-sensitizing mutations are the guideline biomarker for afatinib in NSCLC.",
+      "target": "EGFR/ERBB2"
+    },
+    {
+      "drug": "Osimertinib",
+      "gdsc2_drug_id": 1919,
+      "class": "Targeted",
+      "biomarker": "EGFR",
+      "biomarker_label": "EGFR driver mutation",
+      "biomarker_rationale": "EGFR T790M and exon 19 deletions are the guideline biomarkers for osimertinib in NSCLC.",
+      "target": "EGFR"
+    },
+    {
+      "drug": "Erlotinib",
+      "gdsc2_drug_id": 1168,
+      "class": "Targeted",
+      "biomarker": "EGFR",
+      "biomarker_label": "EGFR driver mutation",
+      "biomarker_rationale": "EGFR-activating mutations are the guideline biomarker for erlotinib in NSCLC.",
+      "target": "EGFR"
+    },
+    {
+      "drug": "Lapatinib",
+      "gdsc2_drug_id": 1558,
+      "class": "Targeted",
+      "biomarker": "ERBB2",
+      "biomarker_label": "ERBB2 driver mutation",
+      "biomarker_rationale": "ERBB2 (HER2) amplification/mutation defines lapatinib-sensitive breast cancer; mutation is the available somatic gene-level proxy (amplification not used).",
+      "target": "EGFR/ERBB2"
+    },
+    {
+      "drug": "Olaparib",
+      "gdsc2_drug_id": 1017,
+      "class": "Targeted",
+      "biomarker": "BRCA1/2",
+      "biomarker_label": "BRCA1 or BRCA2 driver mutation",
+      "biomarker_rationale": "BRCA1/BRCA2 loss-of-function is the guideline homologous-recombination biomarker for olaparib.",
+      "target": "PARP1/2"
+    },
+    {
+      "drug": "Nutlin-3a (-)",
+      "gdsc2_drug_id": 1047,
+      "class": "Targeted",
+      "biomarker": "TP53",
+      "biomarker_label": "TP53 driver mutation",
+      "biomarker_rationale": "Nutlin-3a inhibits MDM2 and requires wild-type TP53; TP53 mutation is the canonical resistance biomarker.",
+      "target": "MDM2"
+    },
+    {
+      "drug": "Venetoclax",
+      "gdsc2_drug_id": 1909,
+      "class": "Targeted",
+      "biomarker": "BCL2",
+      "biomarker_label": "BCL2 driver mutation",
+      "biomarker_rationale": "BCL2 is the direct target; BCL2 mutation is the available gene-level proxy because expression/translocation biomarkers are outside the single-mutation design.",
+      "target": "BCL2"
+    },
+    {
+      "drug": "Alpelisib",
+      "gdsc2_drug_id": 1560,
+      "class": "Targeted",
+      "biomarker": "PIK3CA",
+      "biomarker_label": "PIK3CA driver mutation",
+      "biomarker_rationale": "PIK3CA hotspot mutations are the guideline biomarker for alpelisib in HR+ HER2- breast cancer.",
+      "target": "PI3K alpha"
+    },
+    {
+      "drug": "Palbociclib",
+      "gdsc2_drug_id": 1054,
+      "class": "Targeted",
+      "biomarker": "RB1",
+      "biomarker_label": "RB1 driver mutation",
+      "biomarker_rationale": "RB1 loss is the canonical resistance biomarker for CDK4/6 inhibition; RB1 mutation is the available gene-level proxy.",
+      "target": "CDK4/6"
+    },
+    {
+      "drug": "Crizotinib",
+      "gdsc2_drug_id": 1083,
+      "class": "Targeted",
+      "biomarker": "ALK",
+      "biomarker_label": "ALK driver mutation",
+      "biomarker_rationale": "ALK rearrangement is the guideline biomarker for crizotinib; ALK mutation is the available mutation-only proxy (gene fusions are absent from the mutation-only design).",
+      "target": "ALK/MET/ROS1"
+    },
+    {
+      "drug": "Cisplatin",
+      "gdsc2_drug_id": 1005,
+      "class": "Cytotoxic",
+      "biomarker": "TP53",
+      "biomarker_label": "TP53 driver mutation",
+      "biomarker_rationale": "No guideline somatic point-mutation biomarker exists for platinum chemotherapy; TP53 (DNA-damage/apoptosis pathway) is the prespecified single-driver comparator.",
+      "target": "DNA crosslinker"
+    },
+    {
+      "drug": "Paclitaxel",
+      "gdsc2_drug_id": 1080,
+      "class": "Cytotoxic",
+      "biomarker": "TP53",
+      "biomarker_label": "TP53 driver mutation",
+      "biomarker_rationale": "No guideline somatic point-mutation biomarker exists for taxanes; TP53 is the prespecified single-driver comparator.",
+      "target": "Microtubule stabiliser"
+    },
+    {
+      "drug": "Docetaxel",
+      "gdsc2_drug_id": 1007,
+      "class": "Cytotoxic",
+      "biomarker": "TP53",
+      "biomarker_label": "TP53 driver mutation",
+      "biomarker_rationale": "No guideline somatic point-mutation biomarker exists for taxanes; TP53 is the prespecified single-driver comparator.",
+      "target": "Microtubule stabiliser"
+    },
+    {
+      "drug": "Gemcitabine",
+      "gdsc2_drug_id": 1190,
+      "class": "Cytotoxic",
+      "biomarker": "TP53",
+      "biomarker_label": "TP53 driver mutation",
+      "biomarker_rationale": "No guideline somatic point-mutation biomarker exists for gemcitabine; TP53 is the prespecified single-driver comparator.",
+      "target": "Pyrimidine antimetabolite"
+    },
+    {
+      "drug": "5-Fluorouracil",
+      "gdsc2_drug_id": 1073,
+      "class": "Cytotoxic",
+      "biomarker": "TP53",
+      "biomarker_label": "TP53 driver mutation",
+      "biomarker_rationale": "DPYD guides toxicity rather than tumor response; TP53 is the prespecified single-driver response comparator for fluoropyrimidine chemotherapy.",
+      "target": "Antimetabolite (DNA & RNA)"
+    },
+    {
+      "drug": "Irinotecan",
+      "gdsc2_drug_id": 1088,
+      "class": "Cytotoxic",
+      "biomarker": "TP53",
+      "biomarker_label": "TP53 driver mutation",
+      "biomarker_rationale": "UGT1A1 guides toxicity rather than response; TP53 is the prespecified single-driver response comparator for topoisomerase-I inhibition.",
+      "target": "TOP1"
+    },
+    {
+      "drug": "Vinorelbine",
+      "gdsc2_drug_id": 2048,
+      "class": "Cytotoxic",
+      "biomarker": "TP53",
+      "biomarker_label": "TP53 driver mutation",
+      "biomarker_rationale": "No guideline somatic point-mutation biomarker exists for vinca alkaloids; TP53 is the prespecified single-driver comparator.",
+      "target": "Microtubule destabiliser"
+    }
+  ],
+  "biomarker_genes": [
+    "BRAF",
+    "EGFR",
+    "ERBB2",
+    "BRCA1",
+    "BRCA2",
+    "TP53",
+    "BCL2",
+    "PIK3CA",
+    "RB1",
+    "ALK",
+    "KRAS"
+  ],
+  "model_hyperparameters": {
+    "ridge_alpha_mutation": 1.0,
+    "ridge_alpha_expression": 100.0,
+    "ridge_alpha_combined": 100.0,
+    "elasticnet_alpha": 0.05,
+    "elasticnet_l1_ratio": 0.5,
+    "elasticnet_max_iter": 3000,
+    "lgbm_n_estimators": 120,
+    "lgbm_learning_rate": 0.06,
+    "lgbm_num_leaves": 15,
+    "lgbm_min_child_samples": 20,
+    "lgbm_subsample": 0.8,
+    "lgbm_colsample_mutation": 0.8,
+    "lgbm_colsample_expression": 0.3,
+    "lgbm_reg_lambda": 1.0,
+    "lgbm_max_bin": 63
+  }
+}

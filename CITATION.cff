@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it using the metadata below."
+type: software
+title: "What Transfers Across Cancer Lineages? Predicting Drug Sensitivity from RNA and Mutation Profiles"
+authors:
+  - family-names: Prince
+    given-names: Godfrey
+    orcid: "https://orcid.org/0009-0000-0746-7947"
+    affiliation: "Department of AI & Analytics, Apollo Hospitals, Chennai, India"
+    email: "drgodfreyprince_a@apollohospitals.com"
+url: "https://github.com/GodfreyPrince/oncology-ic50-lineage-transfer"
+repository-code: "https://github.com/GodfreyPrince/oncology-ic50-lineage-transfer"
+license: MIT
+date-released: "2027-01-01"
+keywords:
+  - "drug sensitivity"
+  - "IC50"
+  - "GDSC2"
+  - "DepMap"
+  - "lineage shift"
+  - "transcriptomics"
+  - "pharmacogenomics"
+  - "leave-one-lineage-out"

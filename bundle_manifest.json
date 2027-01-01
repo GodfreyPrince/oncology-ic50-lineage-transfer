@@ -1,0 +1,117 @@
+{
+  "project": "project-08-oncology-ic50",
+  "title": "What transfers across cancer lineages? Predicting drug sensitivity from RNA and mutation profiles",
+  "version": "1.0.0",
+  "generated_utc": "2027-01-01T09:41:57Z",
+  "archive_top_level": "project-08-oncology-ic50",
+  "release_files": {
+    "paper.pdf": {
+      "bytes": 869957,
+      "sha256": "a06860daec81a0a51eedf94cded0ddd18032aa8030137da7dca4332a1989da61"
+    },
+    "CITATION.cff": {
+      "bytes": 1567,
+      "sha256": "9081bccc61c06a491a66cc59cedc01e610a240ab816d23aa8ab14b0b4fc20cf9"
+    },
+    "zenodo.json": {
+      "bytes": 1838,
+      "sha256": "4ba0d5136f70ed82af8a84cf49b0305200a2175083061ea116b86395c94f80dd"
+    },
+    "metadata.json": {
+      "bytes": 2380,
+      "sha256": "8fb26104cbca7c619822789a5ac97ec8867d5bc6b3fa96078a4dec002d61298e"
+    },
+    "README_ZENODO.md": {
+      "bytes": 6963,
+      "sha256": "b7318148f20d9652262d1f1e76db6bc327a28634b33c1a215f846654125bba3d"
+    },
+    "bundle.tar.gz": {
+      "bytes": 1492211,
+      "sha256": "4918ee6a3cef01f2e404ab8f670e79eef76f25b38f28eed5d02a88544cdfa89c"
+    }
+  },
+  "archive_files": [
+    {
+      "path": "CITATION.cff",
+      "bytes": 1567,
+      "sha256": "9081bccc61c06a491a66cc59cedc01e610a240ab816d23aa8ab14b0b4fc20cf9"
+    },
+    {
+      "path": "README_ZENODO.md",
+      "bytes": 6963,
+      "sha256": "b7318148f20d9652262d1f1e76db6bc327a28634b33c1a215f846654125bba3d"
+    },
+    {
+      "path": "configs/oncology_config.json",
+      "bytes": 9883,
+      "sha256": "1dcd1fe7f45dc1f24d77fa507bc45e1b5c8cc256696f48c107cf70d16cda1c70"
+    },
+    {
+      "path": "figures/fig1_random_vs_loco_transfer.png",
+      "bytes": 263686,
+      "sha256": "f64dc4d52cd4713383e954895578d9ed3b56fc4eb91a53d5cf95e461c310f337"
+    },
+    {
+      "path": "figures/fig2_multigene_vs_single_biomarker.png",
+      "bytes": 336979,
+      "sha256": "2fe70d214055e1966d0ad63cc852c6fc8468e8e03af2863d6c4847921a4a8211"
+    },
+    {
+      "path": "figures/fig3_pooled_vs_within.png",
+      "bytes": 271107,
+      "sha256": "3602effc22f288197165ceffc186d2c1d5d0ee70eff3077669a3be951e0a5f70"
+    },
+    {
+      "path": "manuscript/project_08_oncology_ic50.md",
+      "bytes": 12929,
+      "sha256": "5cb313fd8832de8801534fb327258060e2fe64bfafdcc965fb70b2044c6ec831"
+    },
+    {
+      "path": "metadata.json",
+      "bytes": 2380,
+      "sha256": "8fb26104cbca7c619822789a5ac97ec8867d5bc6b3fa96078a4dec002d61298e"
+    },
+    {
+      "path": "paper.pdf",
+      "bytes": 869957,
+      "sha256": "a06860daec81a0a51eedf94cded0ddd18032aa8030137da7dca4332a1989da61"
+    },
+    {
+      "path": "results/gdsc_audit.json",
+      "bytes": 22822,
+      "sha256": "2a3bdcdb4293ce5999815a19b1ee4fe49c55a8e0f1d8382437a81dbf9b1e45ae"
+    },
+    {
+      "path": "results/oncology_eval_results.json",
+      "bytes": 600607,
+      "sha256": "7607650ce215ea6584c58c3dcbe62002a5e674bb8061922db520e71ed622a06e"
+    },
+    {
+      "path": "src/evaluate_oncology.py",
+      "bytes": 41988,
+      "sha256": "91cbd4b785e93e3dda24e3460fe10eac230b2d6a7825c0abf7e3be064cf3ac1a"
+    },
+    {
+      "path": "src/recheck.py",
+      "bytes": 1772,
+      "sha256": "f0a05d1f08d748c6cc62049a02bc63d21fe86b97cf2e4689743c219a0688fa4a"
+    },
+    {
+      "path": "src/within_check.py",
+      "bytes": 1145,
+      "sha256": "c843a6196f5d665dd0055efe6c30b2962c009e2827de5a4679c1ee5c35dd3613"
+    },
+    {
+      "path": "zenodo.json",
+      "bytes": 1838,
+      "sha256": "4ba0d5136f70ed82af8a84cf49b0305200a2175083061ea116b86395c94f80dd"
+    }
+  ],
+  "pdf_verification": {
+    "pages": 6,
+    "valid": true,
+    "overflow_count": 0,
+    "figures_embedded": 3,
+    "tables": 1
+  }
+}

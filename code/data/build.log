@@ -1,0 +1,40 @@
+[models] DepMap Model.csv rows=2105
+[gdsc] GDSC2 rows=242036
+[gdsc] selected 20 drugs raw rows=19039
+[match] matched rows=19000 unmatched=39 (cosmic=18587, sanger=413)
+[dedup] duplicate (drug,ModelID) rows=0; unique rows=19000
+[expr] matched models=712 genes=19193 shape=(712, 19193)
+[mut] models with mutation rows=1929; panel genes=538
+[mut] cohort models with profiling=711; driver rows=5507; genes altered=512
+[lineage] pre-filter lineages=27; kept=16; cohort lines=642
+[mut] binary matrix shape=(642, 538) prevalence mean=0.0135
+{
+  "cohort": {
+    "n_cell_lines": 642,
+    "n_lineages": 16,
+    "n_drugs": 20,
+    "n_targeted": 13,
+    "n_cytotoxic": 7,
+    "n_response_rows": 12637,
+    "n_expression_genes": 19193,
+    "n_mutation_panel_genes": 538,
+    "n_mutation_genes_altered_in_cohort": 512,
+    "ln_ic50_mean": 1.7923,
+    "ln_ic50_sd": 3.1602
+  },
+  "checks": {
+    "all_drugs_ge_400_lines": true,
+    "all_drugs_ge_10_lineages": true,
+    "zero_duplicate_cell_lines_per_drug": true,
+    "all_lineages_ge_15_lines": true,
+    "paired_complete_rows": true,
+    "expression_mutation_model_alignment": true,
+    "zero_missing_ic50": true,
+    "zero_missing_expression": true,
+    "no_auth_used": true,
+    "n_drugs_20": true,
+    "targeted_13_cytotoxic_7": true
+  },
+  "all_checks_passed": true,
+  "runtime_seconds": 15.0
+}

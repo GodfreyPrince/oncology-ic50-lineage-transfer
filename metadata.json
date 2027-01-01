@@ -1,0 +1,50 @@
+{
+  "project_id": "project-08-oncology-ic50",
+  "project_number": "08",
+  "series": "Clinical AI Under Pressure",
+  "title": "What transfers across cancer lineages? Predicting drug sensitivity from RNA and mutation profiles",
+  "short_title": "Drug sensitivity across cancer lineages",
+  "subtitle": "A GDSC2 and DepMap cell-line analysis · Research draft",
+  "authors": [
+    {
+      "name": "Godfrey Prince",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "publication_date": "2027-01-01",
+  "version": "1.0.0",
+  "license": "CC-BY-4.0",
+  "code_license": "MIT",
+  "language": "eng",
+  "keywords": [
+    "drug sensitivity",
+    "GDSC2",
+    "DepMap",
+    "lineage shift",
+    "transcriptomics"
+  ],
+  "description": "For the RNA ensemble, mean pooled Pearson r fell from 0.613 to 0.526, with declines for all 20 drugs. Mean within-lineage r changed less, from 0.352 to 0.346. RNA exceeded the binary proxy in pooled correlation for all drugs, but only 15 paired 95% intervals excluded zero. The proxy produced constant predictions in 98 of 320 held-out drug–lineage groups. Among the other 222 groups, mean r was 0.374 for RNA versus 0.116 for the proxy. For dabrafenib, the comparison reversed: BRAF outperformed RNA within the ten lineages where both varied.",
+  "repo_url": "https://github.com/Gcprince/clinical-ai-under-pressure",
+  "repo_subdir": "project-08-oncology-ic50",
+  "manuscript": "manuscript/project_08_oncology_ic50.md",
+  "figures": [
+    {
+      "file": "figures/fig1_random_vs_loco_transfer.png",
+      "label": "Figure 1",
+      "section": "3.1",
+      "caption": "RNA predictions under the two validation schemes. Each segment connects correlations from the same lines for one drug."
+    },
+    {
+      "file": "figures/fig2_multigene_vs_single_biomarker.png",
+      "label": "Figure 2",
+      "section": "3.2",
+      "caption": "Paired change in pooled LOCO correlation relative to the indicated binary proxy. Orange intervals span zero. Intervals reflect the selected lines and lineages, not an independent clinical cohort."
+    },
+    {
+      "file": "figures/fig3_pooled_vs_within.png",
+      "label": "Figure 3",
+      "section": "3.3",
+      "caption": "Pooled versus equally weighted within-lineage correlations for RNA under LOCO. The two summaries differ both in the variation measured and in how they weight lineages."
+    }
+  ]
+}

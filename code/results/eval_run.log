@@ -1,0 +1,105 @@
+[Dabrafenib] n=632 lin=16 R_r=0.504 R_mg=0.647 LOCO_single=0.385 LOCO_mg=0.457 (87.9s)
+[Trametinib] n=641 lin=16 R_r=0.337 R_mg=0.685 LOCO_single=0.259 LOCO_mg=0.450 (86.0s)
+[Selumetinib] n=627 lin=16 R_r=0.337 R_mg=0.615 LOCO_single=0.260 LOCO_mg=0.361 (76.5s)
+[Afatinib] n=640 lin=16 R_r=0.003 R_mg=0.484 LOCO_single=-0.078 LOCO_mg=0.439 (74.8s)
+[Osimertinib] n=633 lin=16 R_r=0.056 R_mg=0.473 LOCO_single=-0.042 LOCO_mg=0.401 (68.9s)
+[Erlotinib] n=631 lin=16 R_r=0.016 R_mg=0.438 LOCO_single=-0.084 LOCO_mg=0.349 (74.6s)
+[Lapatinib] n=640 lin=16 R_r=-0.053 R_mg=0.513 LOCO_single=-0.359 LOCO_mg=0.425 (79.8s)
+[Olaparib] n=641 lin=16 R_r=0.013 R_mg=0.692 LOCO_single=-0.423 LOCO_mg=0.644 (71.6s)
+[Nutlin-3a (-)] n=642 lin=16 R_r=0.565 R_mg=0.735 LOCO_single=0.521 LOCO_mg=0.665 (79.5s)
+[Venetoclax] n=634 lin=16 R_r=-0.077 R_mg=0.728 LOCO_single=-0.564 LOCO_mg=0.644 (100.6s)
+[Alpelisib] n=640 lin=16 R_r=0.249 R_mg=0.419 LOCO_single=0.185 LOCO_mg=0.332 (75.1s)
+[Palbociclib] n=642 lin=16 R_r=0.164 R_mg=0.691 LOCO_single=-0.080 LOCO_mg=0.673 (76.7s)
+[Crizotinib] n=640 lin=16 R_r=-0.053 R_mg=0.620 LOCO_single=-0.434 LOCO_mg=0.516 (82.0s)
+[Cisplatin] n=525 lin=16 R_r=0.111 R_mg=0.704 LOCO_single=-0.129 LOCO_mg=0.671 (64.9s)
+[Paclitaxel] n=634 lin=16 R_r=-0.034 R_mg=0.596 LOCO_single=-0.284 LOCO_mg=0.541 (85.9s)
+[Docetaxel] n=641 lin=16 R_r=-0.046 R_mg=0.562 LOCO_single=-0.311 LOCO_mg=0.498 (80.2s)
+[Gemcitabine] n=639 lin=16 R_r=0.125 R_mg=0.678 LOCO_single=-0.061 LOCO_mg=0.652 (130.3s)
+[5-Fluorouracil] n=642 lin=16 R_r=0.165 R_mg=0.627 LOCO_single=-0.018 LOCO_mg=0.528 (88.5s)
+[Irinotecan] n=640 lin=16 R_r=0.086 R_mg=0.712 LOCO_single=-0.194 LOCO_mg=0.683 (81.9s)
+[Vinorelbine] n=633 lin=16 R_r=-0.065 R_mg=0.630 LOCO_single=-0.468 LOCO_mg=0.590 (94.2s)
+wrote /home/gcprincepro/clinical-ai/project-08-oncology-ic50/results/oncology_eval_results.json; runtime=1660.7s
+{
+  "random": {
+    "Single-Mutation Biomarker": 0.1202,
+    "Multi-Driver Mutation Panel": 0.3419,
+    "Multi-Gene Transcriptomic ML": 0.6125,
+    "Combined Expression + Mutations": 0.6149,
+    "Tissue-Mean Only": 0.4749
+  },
+  "loco": {
+    "Single-Mutation Biomarker": -0.0959,
+    "Multi-Driver Mutation Panel": 0.1571,
+    "Multi-Gene Transcriptomic ML": 0.5259,
+    "Combined Expression + Mutations": 0.5347,
+    "Tissue-Mean Only": null
+  }
+}
+{
+  "random": {
+    "Single-Mutation Biomarker": 0.0376,
+    "Multi-Driver Mutation Panel": 0.1285,
+    "Multi-Gene Transcriptomic ML": 0.3523,
+    "Combined Expression + Mutations": 0.3532,
+    "Tissue-Mean Only": 0.0
+  },
+  "loco": {
+    "Single-Mutation Biomarker": 0.0802,
+    "Multi-Driver Mutation Panel": 0.125,
+    "Multi-Gene Transcriptomic ML": 0.3457,
+    "Combined Expression + Mutations": 0.3414,
+    "Tissue-Mean Only": 0.0
+  }
+}
+{
+  "multigene_vs_single_random": {
+    "n_multigene_beats_point": 20,
+    "n_multigene_loses_point": 0,
+    "n_ties_point": 0,
+    "n_multigene_beats_ci_excludes_0": 18,
+    "n_multigene_loses_ci_below_0": 0,
+    "mean_delta_r": 0.4923,
+    "median_delta_r": 0.5402
+  },
+  "multigene_vs_single_loco": {
+    "n_multigene_beats_point": 20,
+    "n_multigene_loses_point": 0,
+    "n_ties_point": 0,
+    "n_multigene_beats_ci_excludes_0": 15,
+    "n_multigene_loses_ci_below_0": 0,
+    "mean_delta_r": 0.6218,
+    "median_delta_r": 0.7331
+  }
+}
+{
+  "mean_tissue_mean_r": 0.4749,
+  "mean_multigene_r": 0.6125,
+  "mean_gain_of_multigene_over_tissue_mean": 0.1376,
+  "n_drugs_tissue_mean_above_multigene": 0
+}
+{
+  "Single-Mutation Biomarker": {
+    "mean_loco_minus_random": -0.2161,
+    "median_loco_minus_random": -0.2134,
+    "n_negative": 20,
+    "n_positive": 0
+  },
+  "Multi-Driver Mutation Panel": {
+    "mean_loco_minus_random": -0.1847,
+    "median_loco_minus_random": -0.2003,
+    "n_negative": 20,
+    "n_positive": 0
+  },
+  "Multi-Gene Transcriptomic ML": {
+    "mean_loco_minus_random": -0.0866,
+    "median_loco_minus_random": -0.0711,
+    "n_negative": 20,
+    "n_positive": 0
+  },
+  "Combined Expression + Mutations": {
+    "mean_loco_minus_random": -0.0802,
+    "median_loco_minus_random": -0.0623,
+    "n_negative": 20,
+    "n_positive": 0
+  }
+}

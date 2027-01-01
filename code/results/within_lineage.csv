@@ -1,0 +1,321 @@
+drug,lineage,n,proxy,rna,combined
+5-Fluorouracil,Bladder/Urinary Tract,16,0.233134,-0.013601,-0.027700
+5-Fluorouracil,Bone,17,-0.208412,0.488463,0.516345
+5-Fluorouracil,Bowel,43,0.263382,0.496056,0.410714
+5-Fluorouracil,Breast,47,0.070958,0.332420,0.230064
+5-Fluorouracil,CNS/Brain,37,-0.095286,0.357422,0.311861
+5-Fluorouracil,Esophagus/Stomach,51,0.098756,0.281977,0.265777
+5-Fluorouracil,Head and Neck,26,0.184942,0.101706,0.069435
+5-Fluorouracil,Kidney,19,0.126965,0.054126,0.101130
+5-Fluorouracil,Lung,135,0.110437,0.408040,0.396362
+5-Fluorouracil,Lymphoid,86,0.332918,0.217629,0.265791
+5-Fluorouracil,Myeloid,32,0.439767,0.464209,0.497513
+5-Fluorouracil,Ovary/Fallopian Tube,34,0.056640,0.497279,0.439632
+5-Fluorouracil,Pancreas,28,0.011320,0.354058,0.215586
+5-Fluorouracil,Peripheral Nervous System,18,0.162883,0.136121,0.120204
+5-Fluorouracil,Skin,37,-0.298301,0.190831,0.205890
+5-Fluorouracil,Uterus,16,0.702365,0.274341,-0.228729
+Afatinib,Bladder/Urinary Tract,16,,0.400942,0.442061
+Afatinib,Bone,17,,0.208434,0.232238
+Afatinib,Bowel,43,0.123514,0.346460,0.339856
+Afatinib,Breast,45,,0.250553,0.345107
+Afatinib,CNS/Brain,37,-0.022571,0.126210,-0.004773
+Afatinib,Esophagus/Stomach,51,-0.038767,0.494384,0.498643
+Afatinib,Head and Neck,26,,0.460215,0.330808
+Afatinib,Kidney,19,,-0.080798,-0.116888
+Afatinib,Lung,135,0.282431,0.393305,0.385589
+Afatinib,Lymphoid,86,0.057175,0.076080,0.046849
+Afatinib,Myeloid,32,,-0.020012,0.037684
+Afatinib,Ovary/Fallopian Tube,34,,0.377029,0.430076
+Afatinib,Pancreas,28,,0.363046,0.362557
+Afatinib,Peripheral Nervous System,18,,0.108423,-0.010249
+Afatinib,Skin,37,,0.635746,0.610021
+Afatinib,Uterus,16,0.007072,0.214654,0.165493
+Alpelisib,Bladder/Urinary Tract,16,0.514056,0.465316,0.551770
+Alpelisib,Bone,17,,0.240465,0.003983
+Alpelisib,Bowel,43,0.492459,0.218419,0.447859
+Alpelisib,Breast,46,0.601323,0.410100,0.632135
+Alpelisib,CNS/Brain,37,-0.198216,0.331000,0.092389
+Alpelisib,Esophagus/Stomach,51,0.304776,0.406484,0.485430
+Alpelisib,Head and Neck,26,0.282742,0.145461,0.287327
+Alpelisib,Kidney,19,0.417490,0.187819,0.378724
+Alpelisib,Lung,134,0.197434,0.155714,0.244129
+Alpelisib,Lymphoid,86,0.098566,0.133124,0.114984
+Alpelisib,Myeloid,32,-0.048436,0.137198,0.036308
+Alpelisib,Ovary/Fallopian Tube,34,0.429484,0.283794,0.450778
+Alpelisib,Pancreas,28,,0.432140,0.403642
+Alpelisib,Peripheral Nervous System,18,,-0.312652,-0.390820
+Alpelisib,Skin,37,0.417095,0.099222,0.250333
+Alpelisib,Uterus,16,0.235430,-0.037047,0.481321
+Cisplatin,Bladder/Urinary Tract,15,-0.091542,0.740377,0.704018
+Cisplatin,Bone,17,-0.429796,0.777201,0.764642
+Cisplatin,Bowel,37,0.482616,0.590195,0.533719
+Cisplatin,Breast,47,0.014571,0.347510,0.249466
+Cisplatin,CNS/Brain,29,-0.342001,0.460881,0.485796
+Cisplatin,Esophagus/Stomach,47,-0.185960,0.464571,0.315800
+Cisplatin,Head and Neck,19,-0.645875,0.507478,0.534978
+Cisplatin,Kidney,15,-0.021798,0.409989,0.529798
+Cisplatin,Lung,103,-0.117417,0.505117,0.458555
+Cisplatin,Lymphoid,68,0.231521,0.480050,0.460607
+Cisplatin,Myeloid,24,0.506306,0.329701,0.221952
+Cisplatin,Ovary/Fallopian Tube,26,0.133378,0.612528,0.621922
+Cisplatin,Pancreas,27,0.156344,0.579770,0.594293
+Cisplatin,Peripheral Nervous System,14,0.041202,0.483736,0.573476
+Cisplatin,Skin,23,0.044057,0.357831,0.323212
+Cisplatin,Uterus,14,0.385805,0.339799,0.259895
+Crizotinib,Bladder/Urinary Tract,16,,0.111629,0.137539
+Crizotinib,Bone,17,,0.634218,0.631794
+Crizotinib,Bowel,43,,0.442408,0.465311
+Crizotinib,Breast,46,,-0.067567,-0.007355
+Crizotinib,CNS/Brain,37,,0.291502,0.318017
+Crizotinib,Esophagus/Stomach,51,0.065301,-0.031865,0.012823
+Crizotinib,Head and Neck,26,,0.112798,0.122301
+Crizotinib,Kidney,19,,0.335872,0.395048
+Crizotinib,Lung,135,-0.139707,0.388792,0.376716
+Crizotinib,Lymphoid,85,,0.059784,0.039402
+Crizotinib,Myeloid,32,,-0.152179,0.043392
+Crizotinib,Ovary/Fallopian Tube,34,0.163126,0.236088,0.266774
+Crizotinib,Pancreas,28,,0.122819,0.131543
+Crizotinib,Peripheral Nervous System,18,-0.154180,0.399629,0.400707
+Crizotinib,Skin,37,,0.157129,0.100083
+Crizotinib,Uterus,16,,0.490923,0.359884
+Dabrafenib,Bladder/Urinary Tract,16,,0.456378,0.329505
+Dabrafenib,Bone,17,0.282423,-0.029600,0.228564
+Dabrafenib,Bowel,42,0.691816,0.386981,0.672893
+Dabrafenib,Breast,46,0.806373,0.406602,0.497777
+Dabrafenib,CNS/Brain,36,0.656199,0.254802,0.570730
+Dabrafenib,Esophagus/Stomach,51,,0.165186,0.171964
+Dabrafenib,Head and Neck,26,,-0.013229,0.005989
+Dabrafenib,Kidney,19,,0.293711,0.303115
+Dabrafenib,Lung,132,0.112182,0.236362,0.313629
+Dabrafenib,Lymphoid,85,0.232011,-0.035711,0.013520
+Dabrafenib,Myeloid,32,0.005037,-0.011912,-0.024071
+Dabrafenib,Ovary/Fallopian Tube,33,0.447301,0.340209,0.432502
+Dabrafenib,Pancreas,28,,0.488078,0.536469
+Dabrafenib,Peripheral Nervous System,18,,-0.189039,-0.255108
+Dabrafenib,Skin,35,0.632084,0.234913,0.523490
+Dabrafenib,Uterus,16,0.033495,0.054557,0.066118
+Docetaxel,Bladder/Urinary Tract,16,0.199818,-0.066474,0.029101
+Docetaxel,Bone,17,0.445367,0.604523,0.654054
+Docetaxel,Bowel,42,-0.427228,0.415055,0.530946
+Docetaxel,Breast,47,0.172369,0.360641,0.213993
+Docetaxel,CNS/Brain,37,0.451472,0.372612,0.354855
+Docetaxel,Esophagus/Stomach,51,0.279793,0.495688,0.500479
+Docetaxel,Head and Neck,26,0.467952,0.359420,0.390795
+Docetaxel,Kidney,19,0.055773,0.202361,0.241364
+Docetaxel,Lung,135,0.011416,0.502845,0.473856
+Docetaxel,Lymphoid,86,-0.035407,0.302626,0.323243
+Docetaxel,Myeloid,32,-0.193688,0.219601,0.124517
+Docetaxel,Ovary/Fallopian Tube,34,0.101820,0.364518,0.417977
+Docetaxel,Pancreas,28,0.021679,0.523256,0.487074
+Docetaxel,Peripheral Nervous System,18,0.074800,0.733925,0.598111
+Docetaxel,Skin,37,-0.399941,0.247064,0.311735
+Docetaxel,Uterus,16,-0.566008,0.183278,0.235708
+Erlotinib,Bladder/Urinary Tract,16,,0.314738,0.373403
+Erlotinib,Bone,17,,0.566053,0.535742
+Erlotinib,Bowel,41,0.143359,0.367196,0.003310
+Erlotinib,Breast,46,,0.220230,0.281511
+Erlotinib,CNS/Brain,37,0.010647,0.045017,0.050035
+Erlotinib,Esophagus/Stomach,50,0.106394,0.446230,0.397968
+Erlotinib,Head and Neck,26,,0.305288,0.149086
+Erlotinib,Kidney,19,,0.148185,0.155001
+Erlotinib,Lung,133,0.145574,0.169192,0.242340
+Erlotinib,Lymphoid,83,-0.037311,0.125884,0.102451
+Erlotinib,Myeloid,30,,0.057143,0.196808
+Erlotinib,Ovary/Fallopian Tube,34,,0.447655,0.546000
+Erlotinib,Pancreas,28,,-0.033423,0.104868
+Erlotinib,Peripheral Nervous System,18,,0.245614,-0.034330
+Erlotinib,Skin,37,,0.599335,0.587117
+Erlotinib,Uterus,16,0.059691,0.188320,0.000490
+Gemcitabine,Bladder/Urinary Tract,16,-0.111976,0.788266,0.714517
+Gemcitabine,Bone,17,-0.197522,0.644776,0.618612
+Gemcitabine,Bowel,42,0.537791,0.530616,0.603738
+Gemcitabine,Breast,46,0.025462,0.403550,0.325330
+Gemcitabine,CNS/Brain,37,-0.146294,0.391809,0.329900
+Gemcitabine,Esophagus/Stomach,51,0.038535,0.424738,0.385921
+Gemcitabine,Head and Neck,26,-0.117173,0.556182,0.553542
+Gemcitabine,Kidney,19,0.318725,0.575769,0.497388
+Gemcitabine,Lung,134,0.055255,0.513267,0.407170
+Gemcitabine,Lymphoid,86,0.157705,0.537694,0.491210
+Gemcitabine,Myeloid,32,0.155220,0.441212,0.337674
+Gemcitabine,Ovary/Fallopian Tube,34,0.027225,0.661257,0.634809
+Gemcitabine,Pancreas,28,-0.060483,0.722432,0.746562
+Gemcitabine,Peripheral Nervous System,18,0.019739,0.222202,0.088434
+Gemcitabine,Skin,37,-0.088195,0.514513,0.504645
+Gemcitabine,Uterus,16,0.387424,0.637760,0.447950
+Irinotecan,Bladder/Urinary Tract,16,-0.121087,0.819085,0.755915
+Irinotecan,Bone,17,-0.243888,0.801253,0.770270
+Irinotecan,Bowel,43,0.456627,0.449234,0.490875
+Irinotecan,Breast,46,0.007243,0.250499,0.167841
+Irinotecan,CNS/Brain,37,-0.184230,0.587432,0.451624
+Irinotecan,Esophagus/Stomach,51,0.022802,0.431003,0.367106
+Irinotecan,Head and Neck,26,-0.380290,0.646026,0.636692
+Irinotecan,Kidney,19,0.306811,0.503413,0.502869
+Irinotecan,Lung,134,-0.040791,0.592199,0.567000
+Irinotecan,Lymphoid,86,0.163452,0.655980,0.608348
+Irinotecan,Myeloid,32,0.280767,0.413913,0.421711
+Irinotecan,Ovary/Fallopian Tube,34,-0.248518,0.576025,0.553796
+Irinotecan,Pancreas,28,-0.101899,0.561354,0.489730
+Irinotecan,Peripheral Nervous System,18,0.124022,0.806703,0.730797
+Irinotecan,Skin,37,-0.252113,0.279791,0.287190
+Irinotecan,Uterus,16,0.348701,0.455726,0.398084
+Lapatinib,Bladder/Urinary Tract,16,0.201204,0.540471,0.480638
+Lapatinib,Bone,17,,0.523406,0.295997
+Lapatinib,Bowel,42,-0.102811,0.255002,0.151622
+Lapatinib,Breast,46,-0.081801,0.390782,0.447912
+Lapatinib,CNS/Brain,37,-0.061312,0.361669,0.263437
+Lapatinib,Esophagus/Stomach,51,-0.067676,0.386147,0.402341
+Lapatinib,Head and Neck,26,,0.373362,0.357126
+Lapatinib,Kidney,19,,-0.249230,-0.270844
+Lapatinib,Lung,135,-0.114402,0.413283,0.446702
+Lapatinib,Lymphoid,86,,-0.086086,0.011885
+Lapatinib,Myeloid,32,,-0.102326,0.045946
+Lapatinib,Ovary/Fallopian Tube,34,-0.199123,0.308112,0.296630
+Lapatinib,Pancreas,28,,0.214121,0.152098
+Lapatinib,Peripheral Nervous System,18,,0.448955,0.393647
+Lapatinib,Skin,37,,0.417758,0.251031
+Lapatinib,Uterus,16,-0.534406,0.408470,0.100807
+Nutlin-3a (-),Bladder/Urinary Tract,16,0.915765,0.558803,0.731719
+Nutlin-3a (-),Bone,17,0.164398,0.630918,0.685084
+Nutlin-3a (-),Bowel,43,0.813354,0.731792,0.783810
+Nutlin-3a (-),Breast,47,0.399633,0.382662,0.435650
+Nutlin-3a (-),CNS/Brain,37,0.410318,0.589917,0.550192
+Nutlin-3a (-),Esophagus/Stomach,51,0.467213,0.441999,0.500287
+Nutlin-3a (-),Head and Neck,26,0.244014,0.164695,0.265251
+Nutlin-3a (-),Kidney,19,0.696869,0.650904,0.707786
+Nutlin-3a (-),Lung,135,0.378073,0.374641,0.419526
+Nutlin-3a (-),Lymphoid,86,0.566683,0.449661,0.596791
+Nutlin-3a (-),Myeloid,32,0.770675,0.674215,0.831274
+Nutlin-3a (-),Ovary/Fallopian Tube,34,0.424483,0.585651,0.638538
+Nutlin-3a (-),Pancreas,28,0.324557,0.450641,0.510924
+Nutlin-3a (-),Peripheral Nervous System,18,0.552484,0.632051,0.669344
+Nutlin-3a (-),Skin,37,0.490482,0.117839,0.229074
+Nutlin-3a (-),Uterus,16,0.762845,0.880520,0.806577
+Olaparib,Bladder/Urinary Tract,16,,0.440091,0.521581
+Olaparib,Bone,17,,0.796905,0.779984
+Olaparib,Bowel,43,-0.245490,0.383822,0.395068
+Olaparib,Breast,46,0.121172,0.081212,0.090806
+Olaparib,CNS/Brain,37,,0.612814,0.546219
+Olaparib,Esophagus/Stomach,51,-0.255835,0.254994,0.215396
+Olaparib,Head and Neck,26,,0.029947,0.051838
+Olaparib,Kidney,19,,0.410535,0.485359
+Olaparib,Lung,135,0.033382,0.533414,0.547848
+Olaparib,Lymphoid,86,-0.022408,0.416899,0.463607
+Olaparib,Myeloid,32,0.080721,0.270691,0.305492
+Olaparib,Ovary/Fallopian Tube,34,-0.251515,0.539507,0.555541
+Olaparib,Pancreas,28,-0.344701,0.316318,0.280945
+Olaparib,Peripheral Nervous System,18,,0.500132,0.516423
+Olaparib,Skin,37,,0.107585,0.113139
+Olaparib,Uterus,16,0.161425,0.057967,0.069041
+Osimertinib,Bladder/Urinary Tract,16,,0.456540,0.489607
+Osimertinib,Bone,17,,0.343014,0.069872
+Osimertinib,Bowel,41,0.174250,0.478233,0.451977
+Osimertinib,Breast,46,,0.292900,0.351942
+Osimertinib,CNS/Brain,37,-0.133501,0.044388,-0.011764
+Osimertinib,Esophagus/Stomach,50,0.079933,0.493819,0.489626
+Osimertinib,Head and Neck,26,,0.250549,0.242140
+Osimertinib,Kidney,19,,0.062407,0.123083
+Osimertinib,Lung,133,0.382570,0.286330,0.292536
+Osimertinib,Lymphoid,85,0.003311,-0.068777,0.025289
+Osimertinib,Myeloid,30,,0.161529,0.088165
+Osimertinib,Ovary/Fallopian Tube,34,,0.618410,0.553852
+Osimertinib,Pancreas,28,,-0.021531,0.040924
+Osimertinib,Peripheral Nervous System,18,,0.438256,0.372385
+Osimertinib,Skin,37,,0.604116,0.590976
+Osimertinib,Uterus,16,-0.254243,0.535029,0.497106
+Paclitaxel,Bladder/Urinary Tract,16,0.182930,0.233564,0.196649
+Paclitaxel,Bone,17,0.542557,0.660180,0.616252
+Paclitaxel,Bowel,41,-0.428700,0.394252,0.480180
+Paclitaxel,Breast,46,0.245305,0.370421,0.280137
+Paclitaxel,CNS/Brain,37,0.435783,0.317966,0.187437
+Paclitaxel,Esophagus/Stomach,50,0.159059,0.427609,0.452535
+Paclitaxel,Head and Neck,26,0.505572,0.212015,0.303908
+Paclitaxel,Kidney,19,-0.061057,0.238163,0.161647
+Paclitaxel,Lung,133,0.078637,0.457110,0.445111
+Paclitaxel,Lymphoid,86,0.031260,0.377991,0.375085
+Paclitaxel,Myeloid,30,-0.264694,0.296246,0.461491
+Paclitaxel,Ovary/Fallopian Tube,34,0.214133,0.354865,0.371336
+Paclitaxel,Pancreas,28,-0.015431,0.588969,0.638353
+Paclitaxel,Peripheral Nervous System,18,-0.132788,0.441835,0.397604
+Paclitaxel,Skin,37,0.457710,0.319059,0.318825
+Paclitaxel,Uterus,16,-0.560630,0.024289,0.118376
+Palbociclib,Bladder/Urinary Tract,16,0.329329,0.297490,0.322928
+Palbociclib,Bone,17,0.321923,0.605084,0.651552
+Palbociclib,Bowel,43,0.086462,0.590859,0.585185
+Palbociclib,Breast,47,-0.072707,0.294767,0.263736
+Palbociclib,CNS/Brain,37,0.215433,0.302730,0.312889
+Palbociclib,Esophagus/Stomach,51,0.158215,0.439591,0.459229
+Palbociclib,Head and Neck,26,,0.387605,0.344709
+Palbociclib,Kidney,19,,0.223381,0.252986
+Palbociclib,Lung,135,0.093802,0.385181,0.379643
+Palbociclib,Lymphoid,86,0.189374,0.496826,0.429596
+Palbociclib,Myeloid,32,,0.174371,0.183714
+Palbociclib,Ovary/Fallopian Tube,34,-0.042719,0.554472,0.569854
+Palbociclib,Pancreas,28,,0.460855,0.462743
+Palbociclib,Peripheral Nervous System,18,0.461259,0.057890,0.080990
+Palbociclib,Skin,37,0.159669,0.245652,0.192190
+Palbociclib,Uterus,16,0.079807,0.581334,0.410094
+Selumetinib,Bladder/Urinary Tract,16,,0.521207,0.617916
+Selumetinib,Bone,17,0.127928,0.202664,0.169486
+Selumetinib,Bowel,42,0.328489,0.179093,0.164957
+Selumetinib,Breast,46,0.648709,0.615310,0.540185
+Selumetinib,CNS/Brain,35,0.119115,0.417021,0.404465
+Selumetinib,Esophagus/Stomach,50,,0.403683,0.296890
+Selumetinib,Head and Neck,26,,0.069801,-0.051817
+Selumetinib,Kidney,19,,0.030672,0.092810
+Selumetinib,Lung,134,0.139166,0.409383,0.422750
+Selumetinib,Lymphoid,81,0.144602,0.197397,0.191952
+Selumetinib,Myeloid,32,-0.266227,0.106695,-0.056611
+Selumetinib,Ovary/Fallopian Tube,33,0.241941,0.673641,0.582372
+Selumetinib,Pancreas,26,,0.017809,0.167349
+Selumetinib,Peripheral Nervous System,17,,0.449824,0.398475
+Selumetinib,Skin,37,0.155181,0.200998,0.203652
+Selumetinib,Uterus,16,0.634983,-0.137889,-0.200403
+Trametinib,Bladder/Urinary Tract,16,,0.699854,0.655744
+Trametinib,Bone,17,0.025325,0.734874,0.782140
+Trametinib,Bowel,43,0.267773,0.394505,0.277656
+Trametinib,Breast,46,0.610525,0.642606,0.655855
+Trametinib,CNS/Brain,37,0.196789,0.398835,0.406351
+Trametinib,Esophagus/Stomach,51,,0.650014,0.647610
+Trametinib,Head and Neck,26,,0.177177,0.372498
+Trametinib,Kidney,19,,0.527738,0.440804
+Trametinib,Lung,135,0.202000,0.605851,0.602395
+Trametinib,Lymphoid,86,0.217296,0.167763,0.160744
+Trametinib,Myeloid,32,-0.332785,0.047461,0.074041
+Trametinib,Ovary/Fallopian Tube,34,0.087386,0.510701,0.458549
+Trametinib,Pancreas,28,,0.081954,0.077439
+Trametinib,Peripheral Nervous System,18,,0.655122,0.613990
+Trametinib,Skin,37,0.119564,0.237697,0.239876
+Trametinib,Uterus,16,0.581464,-0.097937,-0.002783
+Venetoclax,Bladder/Urinary Tract,16,,-0.012588,-0.201036
+Venetoclax,Bone,17,,0.613499,0.581964
+Venetoclax,Bowel,41,,0.138805,0.054263
+Venetoclax,Breast,46,,0.288586,0.290838
+Venetoclax,CNS/Brain,37,,0.277823,0.239496
+Venetoclax,Esophagus/Stomach,50,,0.367435,0.382687
+Venetoclax,Head and Neck,26,,-0.015672,0.012965
+Venetoclax,Kidney,19,,0.124527,0.108061
+Venetoclax,Lung,133,,0.605965,0.600339
+Venetoclax,Lymphoid,86,,0.410610,0.409451
+Venetoclax,Myeloid,30,,0.662698,0.651427
+Venetoclax,Ovary/Fallopian Tube,34,,0.369861,0.419462
+Venetoclax,Pancreas,28,,0.190710,0.283065
+Venetoclax,Peripheral Nervous System,18,,0.508954,0.525655
+Venetoclax,Skin,37,,0.214807,0.131390
+Venetoclax,Uterus,16,,0.028757,-0.039545
+Vinorelbine,Bladder/Urinary Tract,16,0.053615,0.070339,-0.121873
+Vinorelbine,Bone,17,-0.384978,0.335076,0.446536
+Vinorelbine,Bowel,42,-0.428943,0.614186,0.566567
+Vinorelbine,Breast,46,-0.073309,0.270136,0.262241
+Vinorelbine,CNS/Brain,36,-0.286175,0.313342,0.348909
+Vinorelbine,Esophagus/Stomach,49,-0.106203,0.287380,0.313341
+Vinorelbine,Head and Neck,26,-0.399969,0.224912,0.194758
+Vinorelbine,Kidney,19,-0.233413,0.194922,0.086685
+Vinorelbine,Lung,133,-0.062588,0.563724,0.550197
+Vinorelbine,Lymphoid,86,-0.005801,0.285786,0.251137
+Vinorelbine,Myeloid,31,0.279491,0.101561,0.177501
+Vinorelbine,Ovary/Fallopian Tube,34,-0.142909,0.521068,0.495008
+Vinorelbine,Pancreas,28,-0.119110,0.519255,0.595616
+Vinorelbine,Peripheral Nervous System,17,0.220174,0.772519,0.698386
+Vinorelbine,Skin,37,-0.351603,0.128865,0.158086
+Vinorelbine,Uterus,16,0.563474,0.126590,0.234912
